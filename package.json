@@ -1,0 +1,21 @@
+{
+    "name": "node-rest-api",
+    "version": "1.0.0",
+    "description": "RESTful API developed with Node.js and Express",
+    "main": "server.js",
+    "directories": {
+        "doc": "docs",
+        "test": "tests"
+    },
+    "scripts": {
+        "test": "node --test",
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "keywords": [],
+    "type": "module",
+    "private": true,
+    "dependencies": {
+        "express": "^5.3.0"
+    }
+}
